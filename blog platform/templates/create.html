@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="form-box">
+    <h2>Create New Post ✍️</h2>
+
+    <form method="POST">
+        <input type="text" name="title" placeholder="Enter title" required>
+        <textarea name="content" rows="6" placeholder="Write your post..." required></textarea>
+        <button type="submit">Post 🚀</button>
+    </form>
+</div>
+
+{% endblock %}
